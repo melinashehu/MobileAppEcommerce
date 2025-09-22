@@ -49,6 +49,7 @@ const LogInScreen = () => {
       );
     }
   };
+
   return (
     <>
       <KeyboardAvoidingView
